@@ -27,3 +27,8 @@ print(nomeFilme.replace("Sistema", "Governo"))  # Nenhum Sistema está livre de 
 
 #quebrar uma string em partes
 print(filmeDescricao.split(","))  # ['Nenhum', 'Sistema', 'está', 'livre', 'de', 'erros.'], splits the string into a list of words
+
+nome = "Manuel"
+sobrenome= "Silva"
+nome = nome.upper()  # manuel
+print(f"{nome} {sobrenome}")  # Manuel Silva, using f-string for formatting
